@@ -1,0 +1,41 @@
+*Game: Bartok*
+A game is composed of the following components: a deck, a play area, and players. 
+
+A deck is composed of  a set of 52 unique cards. Cards are composed of a rank and a suite. There are thirteen ranks and 4 suites. Each player has a hand, and hands are set of cards. Player’s also have a turn in which they can play a hand. There is a play area of cards. The play area is a stack of cards that have been played by player during a turn. 
+
+
+
+A game has three stages: setup, play, and end.
+
+The setup stage is composed of shuffling the deck and dealing cards into players hands. The number of cards dealt in this way is either 5 or 7 to each player. The remaining cards stay in the deck. The top card of the deck is then placed into the play area. The setup phase is now complete. 
+
+The play stage is composed of turns. Turns belong to a player, and the player to whom the turn belongs has priority on their turn. Players continue taking turns in a sequential fashion until a winner is determined and the end stage is reached.
+
+On their turn, a player can play a card from their hand onto the most recently played card in the play area. They can only do so if the card they play matches the most recently played card either in suite or rank. If they cannot or choose not to do so (in a form of bluffing) they must instead draw a card. If are no more cards in the deck, all but the top card in the play area are reshuffled into the deck . If you only have one card remaining at the end of your turn, you must reveal your hand, until you have more than one card. If you end your turn with 0 cards, you win the game, and the game progresses to the end stage.
+
+The end stage: all the cards are reclaimed, put in the deck, and the deck is shuffled.
+
+The game bartok is enjoyable because of the social component associated with the ability to bluff. Bluffing, or effectively creating a false narrative to distort other’s perspectives, is an advance social technique that requires terse facial control and careful statements during the play of the game. Since there is not an effective strategy other than bluffing, the game relies on this component to provide entertainment. Particularly deceptive individuals will excel in the game versus those who are more likely to be honest, which allows for a stealthy fantasy or underhanded. 
+
+*Game: President*
+A game is composed of the following components: a deck, a play area, and players with ranks. 
+
+A deck is composed of  a set of 52 unique cards. Cards are composed of a rank and a suite. There are thirteen ranks and 4 suites. Each player has a hand, and hands are set of cards. Player’s also have a turn in which they can play a hand. There is a play area of cards. The play area is a stack of cards that have been played by player during a turn. 
+
+A game has three stages: setup, play, and end.
+
+The setup stage is composed of shuffling the deck and dealing cards into players hands in clockwise order. Cards are dealt to players as evenly as possible until there are no remaining cards in the deck. 
+
+The play stage is composed of turns. Turns belong to a player, and the player to whom the turn belongs has priority on their turn. Players continue taking turns in a sequential fashion until all but one players have run out of cards. 
+
+On their turn, a player must lead if the play area is empty, and must respond if the play area is not empty. A player may lead with 1, 2, or 3 cards of the same rank. The next player can respond by playing the same number of cards that was led with, at an equal to or greater than rank. Alternatively, a player can respond by playing a single two. If a two is played, the play area is cleared and goes to the deck. If a player cannot or chooses not to respond, the play area is cleared, and the cards are discarded into the deck. If the player chose not to respond, play resumes with the previous player. If the board was cleared with a two, then it is their turn, and they can lead as they wish. If the board was responded to, the next player plays.  Play continues until the board is cleared. 
+
+
+When a player runs out of cards, they are removed from play. Play persists until all but one player has run out of cards. The order in which people are removed from play is recorded. 
+
+The end stage. After play if finished the game either continues again with cards dealt based  on the order in which players were removed from play or the game is finished. 
+
+The game provides entertainment through two avenues: the underdog archetype and the power fantasy. The president is particularly effective compared to all other members, and thus has superiority over all other members of the group. The scum is the lowest and most abhorred role, but if they manage to rise in the ranks above the other individuals, they can use the narrative of the underdog to establish their dominance. Additionally, most strategies involve long term planning which rewards methodical thinkers. Most strategic actions involve harming another player through an intentional action that may immediately harm the current player for the benefit of harming another more. Certain cards can be hoarded by the more powerful players, which they can use to lay dominion over others.
+
+
+
